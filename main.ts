@@ -32,6 +32,9 @@ function main(): void {
   if (!lower.includes("searched at 3 a.m.")) {
     fail("line must keep the 3 a.m. search punchline");
   }
+  // Second pass after running it: the exact tab count is the specific
+  // detail that sells the voice, so guard it against vague edits.
+  if (!lower.includes("47 tabs")) fail("line must keep the exact 47 tabs");
   if (!line.endsWith(".")) fail("line must end with a period");
 
   const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
