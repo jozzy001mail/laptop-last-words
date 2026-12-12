@@ -1,0 +1,1 @@
+{"description":"One line: the funniest last words of a dying laptop at 1% battery, 47 tabs open","license":"MIT","main":"main.ts","name":"laptop-last-words","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
